@@ -47,3 +47,15 @@
     gap: 4px 16px;
   }
 }
+
+.app-store-badge {
+  display: inline-block;
+  margin-top: 20px;
+  vertical-align: top;
+}
+
+.hero .app-store-badge img {
+  display: block;
+  width: auto;
+  height: 44px;
+}
