@@ -47,38 +47,3 @@
     gap: 4px 16px;
   }
 }
-
-.store-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px;
-  margin-top: 20px;
-}
-
-.hero .app-store-badge img {
-  display: block;
-  width: auto;
-  height: 44px;
-}
-
-.play-release-link {
-  display: grid;
-  align-content: center;
-  min-height: 44px;
-  padding: 4px 16px;
-  border: 1px solid currentColor;
-  border-radius: 7px;
-  color: #58318d;
-  font-size: 13px;
-  line-height: 1.15;
-  text-decoration: none;
-}
-
-.play-release-link strong {
-  font-size: 18px;
-}
-
-.play-release-link:hover {
-  background: #efe7f6;
-}
