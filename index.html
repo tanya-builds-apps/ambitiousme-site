@@ -3,89 +3,138 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Guided career programmes and short coaching sessions with Sarah, an AI career coach for iPhone and Android.">
+  <meta name="description" content="Set your next career goal with Sarah, your AI career coach. Get a guided plan, weekly tasks and coaching check-ins on iPhone and Android.">
   <meta name="theme-color" content="#fff9f3">
   <title>Ambitious Me · AI Career Coach &amp; Programmes</title>
   <link rel="icon" href="./assets/app-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="./assets/app-icon.png">
   <link rel="stylesheet" href="./assets/style.css">
-  <style id="store-link-styles">
-    .store-links {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 12px;
-      margin-top: 20px;
-    }
-
-    .store-links .app-store-badge {
-      margin: 0;
-    }
-
-    .hero .app-store-badge img {
-      display: block;
-      width: auto;
-      height: 44px;
-    }
-
-    .google-play-badge {
-      display: inline-flex;
-    }
-
-    /* Google's artwork includes a transparent border around the visible badge. */
-    .hero .google-play-badge img {
-      display: block;
-      width: 171px;
-      height: 66px;
-      max-width: none;
-      margin: -11px;
-    }
-  </style>
+  <link rel="stylesheet" href="./assets/home.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <a class="brand" href="./"><img src="./assets/app-icon.png" alt="" width="44" height="44">Ambitious Me</a>
-    <nav aria-label="Main navigation">
-      <a href="./" aria-current="page">Home</a>
-      <a href="./support/">Support</a>
-      <a href="./privacy/">Privacy</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-current="page"><img src="./assets/app-icon.png" alt="" width="44" height="44">Ambitious Me</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Menu" hidden>
+        <span></span>
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="./support/">Support</a>
+        <a href="./privacy/">Privacy</a>
+      </nav>
+    </div>
   </header>
   <main id="main">
-    <section class="hero">
-      <div>
-        <h1>Choose your career goal</h1>
-        <p class="intro">Work towards a promotion, find a better career fit, reduce pressure at work or return to work after leave. Your guided programme gives you practical homework to try between sessions. At each check-in, you and Sarah, your AI career coach, talk through how it went and choose your next step.</p>
-        <div class="store-links">
-          <a class="app-store-badge" href="https://apps.apple.com/app/id6832923226" aria-label="Download Ambitious Me on the App Store">
-            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="132" height="44" referrerpolicy="no-referrer">
-          </a>
-          <a class="google-play-badge" href="https://play.google.com/store/apps/details?id=dev.careerminded.coach" aria-label="Get Ambitious Me on Google Play">
-            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="171" height="66" referrerpolicy="no-referrer">
-          </a>
+    <section class="welcome" aria-labelledby="headline">
+      <div class="wrap welcome-inner">
+        <div class="welcome-copy">
+          <h1 id="headline">Set your next <em>career goal.</em></h1>
+          <p>Do one homework task each week. Then check in with Sarah, your AI career coach, to review your progress.</p>
+          <div class="store-links" id="download">
+            <a class="app-store-badge" href="https://apps.apple.com/app/id6832923226" aria-label="Download Ambitious Me on the App Store">
+              <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="132" height="44" fetchpriority="high" referrerpolicy="no-referrer">
+            </a>
+            <a class="google-play-badge" href="https://play.google.com/store/apps/details?id=dev.careerminded.coach" aria-label="Get Ambitious Me on Google Play">
+              <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="171" height="66" fetchpriority="high" referrerpolicy="no-referrer">
+            </a>
+          </div>
+        </div>
+        <div class="app-preview">
+          <div class="phone goals">
+            <img src="./assets/screens/goals.jpg" width="591" height="1280" alt="Ambitious Me offers four goals, from getting a promotion to reducing pressure at work.">
+          </div>
+          <div class="phone progress">
+            <img src="./assets/screens/progress.jpg" width="591" height="1280" alt="A promotion plan with three of ten steps complete and a manager conversation to rehearse with Sarah.">
+          </div>
         </div>
       </div>
-      <img class="coach-portrait" src="./assets/coach-sarah.svg" alt="Illustration of Sarah" width="216" height="216">
     </section>
-    <div class="grid">
-      <article>
-        <h2>Turn your goal into a plan</h2>
-        <p>Tell Sarah what you want to change at work in a free discovery chat. Preview a plan that shows what you’re working towards and where to begin.</p>
-      </article>
-      <article>
-        <h2>One homework task each week</h2>
-        <p>Try the task, then check in with Sarah about how it went. Revisit your check-in summaries to see how far you’ve come and prepare for your next step.</p>
-      </article>
-      <article>
-        <h2>Go in prepared</h2>
-        <p>Have an interview coming up? Practise an answer with Sarah, get feedback and try again. You can also use a one-off session to rehearse a difficult conversation or tailor your CV to a role.</p>
-      </article>
-    </div>
+    <section class="wrap programme" id="how-it-works" tabindex="-1" aria-labelledby="programme-title">
+      <h2 id="programme-title">Turn your goal <em>into a plan.</em></h2>
+      <p class="overview">Work towards a promotion, find a better career fit, return to work after leave or reduce pressure at work. Start with a free discovery chat and preview your guided programme.</p>
+      <div class="features">
+        <article class="feature homework">
+          <h3>One homework <em>task each week.</em></h3>
+          <p>Aiming for a promotion? Find an example from your work that shows a skill the next role requires.</p>
+          <div class="screen-detail">
+            <img src="./assets/screens/homework.jpg" width="591" height="1280" loading="lazy" alt="An example homework task to map your experience against the next level.">
+          </div>
+        </article>
+        <article class="feature coaching">
+          <h3>Then check in <em>with Sarah.</em></h3>
+          <p>Talk through your strengths and gaps. Rehearse what to say to your manager.</p>
+          <div class="screen-detail">
+            <img src="./assets/screens/coach.jpg" width="591" height="1280" loading="lazy" alt="Sarah’s coaching screen with the option to start a check-in.">
+          </div>
+        </article>
+        <article class="feature completion">
+          <h3>See how far <em>you’ve come.</em></h3>
+          <p>Track the steps you’ve finished. Revisit your check-in summaries to prepare for your next step.</p>
+          <div class="screen-detail">
+            <img src="./assets/screens/complete.jpg" width="591" height="1280" loading="lazy" alt="A completed promotion plan with all ten steps finished.">
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="practice" aria-labelledby="practice-title">
+      <div class="wrap practice-inner">
+        <div class="practice-copy">
+          <h2 id="practice-title">Go in <em>prepared.</em></h2>
+          <p>Rehearse what you’ll say or get your CV ready for a role you want. In a one-off session with Sarah, you can practise an interview answer, get feedback and try again.</p>
+          <a class="download-link" href="#download">Download Ambitious Me <span aria-hidden="true">↑</span></a>
+        </div>
+        <div class="phone practice-screen">
+          <img src="./assets/screens/practice.jpg" width="591" height="1280" loading="lazy" alt="One-off sessions for a work conversation, an offer negotiation, an interview, a presentation or your CV.">
+        </div>
+      </div>
+    </section>
   </main>
   <footer>
     <span>Ambitious Me · Tanya Builds</span>
     <span><a href="./support/">Support</a><a href="./privacy/">Privacy</a></span>
   </footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const header = document.querySelector('.site-header');
+    const navigation = document.getElementById('navigation');
+
+    function setMenuOpen(open) {
+      menuButton.setAttribute('aria-expanded', String(open));
+    }
+
+    menuButton.hidden = false;
+    menuButton.addEventListener('click', () => {
+      setMenuOpen(menuButton.getAttribute('aria-expanded') === 'false');
+    });
+    navigation.addEventListener('click', () => setMenuOpen(false));
+    function closeOutsideMenu(event) {
+      if (!header.contains(event.target)) setMenuOpen(false);
+    }
+
+    document.addEventListener('click', closeOutsideMenu);
+    document.addEventListener('focusin', closeOutsideMenu);
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+        setMenuOpen(false);
+        menuButton.focus();
+      }
+    });
+
+    // Keep both downloads usable if a store's image server is unavailable.
+    for (const badge of document.querySelectorAll('.store-links img')) {
+      function showTextLink() {
+        badge.parentElement.classList.add('store-fallback');
+        badge.replaceWith(badge.alt);
+      }
+
+      if (badge.complete) {
+        if (!badge.naturalWidth) showTextLink();
+      } else {
+        badge.addEventListener('error', showTextLink, { once: true });
+      }
+    }
+  </script>
 </body>
 </html>
