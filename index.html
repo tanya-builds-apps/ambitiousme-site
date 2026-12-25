@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Guided career programmes and short coaching sessions with Sarah, an AI career coach for iPhone.">
+  <meta name="description" content="Guided career programmes and short coaching sessions with Sarah, an AI career coach for iPhone and Android.">
   <meta name="theme-color" content="#fff9f3">
   <title>Ambitious Me · AI Career Coach &amp; Programmes</title>
   <link rel="icon" href="./assets/app-icon.png" type="image/png">
@@ -28,25 +28,17 @@
       height: 44px;
     }
 
-    .play-release-link {
-      display: inline-grid;
-      align-content: center;
-      min-height: 44px;
-      padding: 4px 16px;
-      border: 1px solid currentColor;
-      border-radius: 7px;
-      color: #58318d;
-      font-size: 13px;
-      line-height: 1.15;
-      text-decoration: none;
+    .google-play-badge {
+      display: inline-flex;
     }
 
-    .play-release-link strong {
-      font-size: 18px;
-    }
-
-    .play-release-link:hover {
-      background: #efe7f6;
+    /* Google's artwork includes a transparent border around the visible badge. */
+    .hero .google-play-badge img {
+      display: block;
+      width: 171px;
+      height: 66px;
+      max-width: none;
+      margin: -11px;
     }
   </style>
 </head>
@@ -69,9 +61,8 @@
           <a class="app-store-badge" href="https://apps.apple.com/app/id6832923226" aria-label="Download Ambitious Me on the App Store">
             <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="132" height="44" referrerpolicy="no-referrer">
           </a>
-          <a class="play-release-link" href="./google-play/">
-            <span>Coming soon on</span>
-            <strong>Google Play</strong>
+          <a class="google-play-badge" href="https://play.google.com/store/apps/details?id=dev.careerminded.coach" aria-label="Get Ambitious Me on Google Play">
+            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="171" height="66" referrerpolicy="no-referrer">
           </a>
         </div>
       </div>
